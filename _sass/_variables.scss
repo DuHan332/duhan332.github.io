@@ -95,11 +95,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $primary-color;
+$link-color                 : #854500;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : #59428a;
-$masthead-link-color        : $text-color;
-$masthead-link-color-hover  : $primary-color;
+$link-color-visited         : #70400f;
+$masthead-link-color        : $link-color;
+$masthead-link-color-hover  : $link-color-hover;
 
 
 /*
