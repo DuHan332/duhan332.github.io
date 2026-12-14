@@ -101,6 +101,38 @@
   }
 }
 
+.archive .tool-card {
+  display: block;
+  max-width: 36rem;
+  padding: 1rem 1.25rem;
+  color: $text-color;
+  text-decoration: none;
+  background-color: #fff;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  box-shadow: $surface-shadow;
+
+  &:hover,
+  &:focus {
+    border-color: $primary-color;
+    text-decoration: none;
+
+    .tool-card__title {
+      text-decoration: underline;
+    }
+  }
+
+  .tool-card__title {
+    margin: 0 0 0.4rem;
+    color: $link-color;
+  }
+
+  p {
+    margin: 0;
+    font-size: $type-size-5;
+  }
+}
+
 
 /*
    List view
