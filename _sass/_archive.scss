@@ -84,6 +84,23 @@
   }
 }
 
+.projects-list .archive__item {
+  margin-bottom: 0.85rem;
+  padding: 0.9rem 1rem;
+  background-color: #fff;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  box-shadow: $surface-shadow;
+
+  .archive__item-title {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
 
 /*
    List view

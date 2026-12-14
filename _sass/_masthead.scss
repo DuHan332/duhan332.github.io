@@ -6,6 +6,7 @@
   position: relative;
   background-color: $masthead-background-color;
   border-bottom: 1px solid $border-color;
+  box-shadow: $surface-shadow;
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
   -webkit-animation-delay: 0.15s;

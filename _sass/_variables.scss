@@ -64,7 +64,6 @@ $footer-background-color    : $masthead-background-color;
 $footer-text-color          : #334155;
 
 $primary-color              : #0756a4;
-$accent-blue                : #038dec;
 $accent-amber               : #f5a623;
 $success-color              : #62c462;
 $warning-color              : #f89406;
@@ -95,11 +94,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : #854500;
+$link-color                 : $primary-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : #70400f;
-$masthead-link-color        : $link-color;
-$masthead-link-color-hover  : $link-color-hover;
+$link-color-visited         : #59428a;
+$masthead-link-color        : $text-color;
+$masthead-link-color-hover  : $primary-color;
 
 
 /*
@@ -153,6 +152,7 @@ $susy: (
 
 $border-radius              : 4px;
 $box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$surface-shadow             : 0 1px 2px rgba($text-color, 0.08), 0 4px 12px rgba($text-color, 0.06);
 $navicon-width              : 28px;
 $navicon-height             : 4px;
 $global-transition          : all 0.2s ease-in-out;
