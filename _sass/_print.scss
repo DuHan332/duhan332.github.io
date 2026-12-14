@@ -7,6 +7,10 @@
    ========================================================================== */
 
 @media print {
+  html {
+    background: #fff;
+  }
+
   .masthead,
   .toc,
   .page__share,

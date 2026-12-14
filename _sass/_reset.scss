@@ -8,6 +8,11 @@ html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
   background-color: $background-color;
+  background-image:
+    radial-gradient(circle, rgba($text-color, 0.075) 0.6px, transparent 0.8px),
+    radial-gradient(ellipse at top left, rgba($masthead-background-color, 0.75), transparent 42rem);
+  background-size: 5px 5px, 100% 46rem;
+  background-repeat: repeat, no-repeat;
   font-size: 16px;
 
   @include breakpoint($medium) {
